@@ -16,6 +16,7 @@ use Throwable;
 
 /**
  * Class RestController
+ * @package orpheus-rest
  */
 abstract class RestController extends HttpController {
 	

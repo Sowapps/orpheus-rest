@@ -13,6 +13,7 @@ use Orpheus\Rest\Controller\Api\RestController;
 
 /**
  * Class TemplateController
+ * @package orpheus-rest
  */
 class TemplateController extends RestController {
 	

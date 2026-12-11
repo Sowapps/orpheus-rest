@@ -10,6 +10,7 @@ use Orpheus\EntityDescriptor\User\AbstractUser;
 
 /**
  * Class RestApiGenerator
+ * @package orpheus-rest
  */
 class RestApiRoleAuthenticator {
 	

@@ -10,6 +10,7 @@ use Orpheus\InputController\HttpController\JsonHttpResponse;
 
 /**
  * Class RestUpdateController
+ * @package orpheus-rest
  */
 class RestUpdateController extends EntityRestController {
 	

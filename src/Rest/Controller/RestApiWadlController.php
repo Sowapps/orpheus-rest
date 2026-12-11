@@ -18,6 +18,7 @@ use SimpleXMLElement;
 
 /**
  * Class RestApiWadlController
+ * @package orpheus-rest
  */
 class RestApiWadlController extends HttpController {
 	

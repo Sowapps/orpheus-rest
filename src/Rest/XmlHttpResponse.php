@@ -6,6 +6,7 @@ use Orpheus\InputController\HttpController\HttpResponse;
 
 /**
  * Class XMLHttpResponse
+ * @package orpheus-rest
  */
 class XmlHttpResponse extends HttpResponse {
 	

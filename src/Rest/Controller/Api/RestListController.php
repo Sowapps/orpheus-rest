@@ -11,6 +11,7 @@ use Orpheus\InputController\HttpController\JsonHttpResponse;
 
 /**
  * Class RestListController
+ * @package orpheus-rest
  */
 class RestListController extends EntityRestController {
 	

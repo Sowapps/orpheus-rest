@@ -14,6 +14,7 @@ use Orpheus\Rest\Controller\Api\RestController;
 
 /**
  * Class UserLoginRestController
+ * @package orpheus-rest
  */
 class UserLoginRestController extends RestController {
 	

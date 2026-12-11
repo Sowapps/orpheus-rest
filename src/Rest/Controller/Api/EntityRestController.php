@@ -16,6 +16,7 @@ use Orpheus\Publisher\Exception\FieldNotFoundException;
 
 /**
  * Class EntityRestController
+ * @package orpheus-rest
  */
 abstract class EntityRestController extends RestController {
 	

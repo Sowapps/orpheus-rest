@@ -16,6 +16,7 @@ use Orpheus\Rest\Controller\Api\RestUpdateController;
 
 /**
  * Class RestApiGenerator
+ * @package orpheus-rest
  */
 class RestApiGenerator {
 	

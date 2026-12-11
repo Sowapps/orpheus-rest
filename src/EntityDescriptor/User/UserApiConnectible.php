@@ -5,6 +5,7 @@
 
 namespace Orpheus\EntityDescriptor\User;
 
+/** @package orpheus-rest */
 interface UserApiConnectible {
 	
 	function getAccessToken(): string;

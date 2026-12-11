@@ -7,6 +7,7 @@ namespace Orpheus\Rest;
 
 /**
  * Class RestRouteGenerator
+ * @package orpheus-rest
  */
 class RestRouteGenerator {
 	

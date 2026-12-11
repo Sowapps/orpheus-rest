@@ -10,6 +10,7 @@ use Orpheus\InputController\HttpController\HttpResponse;
 
 /**
  * Class RestDeleteController
+ * @package orpheus-rest
  */
 class RestDeleteController extends EntityRestController {
 	
